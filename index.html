@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumah Bucket Cantik</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hubungkan ke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="Images/logo.png" alt="Logo Rumah Bucket Cantik">
+        <span>Special Bouquet & Gift</span>
+    </div>
+
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div>
+        <h1>Bucket Cantik untuk Momen Spesial</h1>
+        <p>Kami menyediakan bucket uang dan bucket bunga untuk wisuda, pernikahan, ulang tahun dan acara spesial lainnya dengan harga terjangkau.</p>
+        <a href="https://wa.me/6282179382436" target="_blank">Pesan Sekarang</a>
+    </div>
+</section>
+
+<section class="produk" id="produk">
+    <h2>Produk Kami</h2>
+<div style="text-align:center; margin-bottom:25px;">
+    <button onclick="urutkanHarga()" 
+        style="padding:10px 20px; background:#b30059; color:white; border:none; border-radius:25px; cursor:pointer;">
+        Urutkan Harga (Mahal → Murah)
+    </button>
+</div>
+    <div class="grid-produk">
+
+    <!-- 1 -->
+    <div class="kartu">
+        <img src="Images/produk2.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B1</h3>
+            <p class="harga">Mulai Rp100.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="kartu">
+        <img src="Images/produk3.png" alt="Bucket Bunga Pernikahan">
+        <div class="isi">
+            <h3>B2</h3>
+            <p class="harga">Mulai Rp75.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="kartu">
+        <img src="Images/produk4.png" alt="Bucket Ulang Tahun">
+        <div class="isi">
+            <h3>B3</h3>
+            <p class="harga">Mulai Rp185.000</p>
+           <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="kartu">
+        <img src="Images/produk5.png" alt="Bucket Lamaran">
+        <div class="isi">
+            <h3>B4</h3>
+            <p class="harga">Mulai Rp250.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="kartu">
+        <img src="Images/produk6.png" alt="Bucket Snack">
+        <div class="isi">
+            <h3>B5</h3>
+            <p class="harga">Mulai Rp120.000</p>
+           <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="kartu">
+        <img src="Images/produk7.png" alt="Bucket Bunga Mawar">
+        <div class="isi">
+            <h3>B6</h3>
+            <p class="harga">Mulai Rp150.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="kartu">
+        <img src="Images/produk9.png" alt="Bucket Couple">
+        <div class="isi">
+            <h3>B7</h3>
+            <p class="harga">Mulai Rp230.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="kartu">
+        <img src="Images/produk8.png" class="img-8" alt="Bucket Custom">
+        <div class="isi">
+            <h3>Nasi Tumpeng</h3>
+            <p class="harga">Mulai Rp300.000</p>
+           <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk10.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B8</h3>
+            <p class="harga">Mulai Rp35.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk11.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B9</h3>
+            <p class="harga">Mulai Rp60.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk12.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B10</h3>
+            <p class="harga">Mulai Rp35.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk13.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B11</h3>
+            <p class="harga">Mulai Rp65.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk14.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B12</h3>
+            <p class="harga">Mulai Rp45.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk15.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B13</h3>
+            <p class="harga">Mulai Rp45.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk16.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B14</h3>
+            <p class="harga">Mulai Rp40.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk17.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B15</h3>
+            <p class="harga">Mulai Rp50.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+
+<div class="kartu">
+        <img src="Images/produk18.png" alt="Bucket Uang Wisuda">
+        <div class="isi">
+            <h3>B16</h3>
+            <p class="harga">Mulai Rp45.000</p>
+            <a class="tombol" href="#" onclick="kirimWA(this)">
+    Pesan via WhatsApp
+</a>
+        </div>
+    </div>
+</div>
+
+</section>
+
+<footer id="kontak">
+    <p>Hubungi Kami: 0821-7938-2436</p>
+    <p>© 2026 Sahli Stall - Semua Hak Dilindungi</p>
+</footer>
+
+<script>
+let lastScroll = 0;
+const navbar = document.querySelector("nav");
+
+window.addEventListener("scroll", function(){
+    let currentScroll = window.pageYOffset;
+
+    if(currentScroll > lastScroll){
+        navbar.style.top = "-100px";  // sembunyikan
+    } else {
+        navbar.style.top = "0";       // tampilkan
+    }
+
+    lastScroll = currentScroll;
+});
+</script>
+<script>
+function kirimWA(button){
+    let kartu = button.closest(".kartu");
+    let nama = kartu.querySelector("h3").innerText;
+    let harga = kartu.querySelector(".harga").innerText;
+
+    let nomor = "6282179382436";
+
+    let pesan = `Halo Admin Sahli Stall 😊
+
+Saya ingin memesan:
+Produk : ${nama}
+Harga  : ${harga}
+
+Apakah masih tersedia?`;
+
+    let url = `https://wa.me/${nomor}?text=${encodeURIComponent(pesan)}`;
+    window.open(url, '_blank');
+}
+</script>
+
+<script>
+function urutkanHarga(){
+    let container = document.querySelector(".grid-produk");
+    let kartu = Array.from(container.querySelectorAll(".kartu"));
+
+    kartu.sort(function(a, b){
+        let hargaA = a.querySelector(".harga").innerText.replace(/[^0-9]/g, "");
+        let hargaB = b.querySelector(".harga").innerText.replace(/[^0-9]/g, "");
+        return hargaB - hargaA; // Mahal ke Murah
+    });
+
+    kartu.forEach(function(item){
+        container.appendChild(item);
+    });
+}
+</script>
+
+<script>
+window.onload = function(){
+    urutkanHarga();
+}
+</script>
+</body>
+</html>
